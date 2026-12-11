@@ -1,7 +1,7 @@
-# LGB Companion
+# Keizer
 
-Windows installers and update files for LGB Companion, the Let's Game Boys Discord server's
-companion app.
+Windows installers and update files for Keizer (called LGB Companion before 2.5.0), the
+Let's Game Boys Discord server's companion app.
 
 ## Install
 
@@ -27,8 +27,10 @@ Settings > What's new.
 
 ## Your privacy
 
-- The app never reads, changes or connects to a game, its files or its process. The Play button
-  only starts the game, like a desktop shortcut.
+- The app never changes, injects into or reads the memory of a game. The Play button only starts
+  the game, like a desktop shortcut.
+- It sees which programs are running (to know which game you play), and only if you turn it on,
+  it reads a game's own text log (for example Path of Exile 2's) on your PC. That stays on your PC.
 - It downloads game info from our content site and updates from this repo.
 - Signing in with Discord shares your Discord name, picture and server roles with the app's
   server, only to check that you're a member and what you're allowed to do.
@@ -42,7 +44,7 @@ Settings > About.
 
 ## Disclaimer
 
-LGB Companion is a free fan project. It is not affiliated with, endorsed by or sponsored by any
+Keizer is a free fan project. It is not affiliated with, endorsed by or sponsored by any
 game publisher or developer. Game names, logos and art belong to their owners. Game info is
 gathered by the community and can be out of date after a patch. The app is provided as is,
 without warranty of any kind.
